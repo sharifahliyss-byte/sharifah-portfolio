@@ -1,4 +1,4 @@
-# Sharifah Nur Akalili — Portfolio
+# Sharifah Nur Akalili binti Syed Ab Rahman — Portfolio
 
 A responsive, accessible portfolio introducing Sharifah's Public Management studies, community programme contributions, customer-facing experience, strengths and career direction.
 
