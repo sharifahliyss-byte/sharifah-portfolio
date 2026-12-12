@@ -12,4 +12,4 @@ In the repository, open **Settings → Pages** and choose **Deploy from a branch
 
 ## Personal details
 
-The site intentionally uses an email contact link and general location, rather than publishing a home address or phone number. Replace the monogram artwork in `index.html` with a portrait image if desired.
+The site intentionally uses an email contact link and general location, rather than publishing a home address or phone number. The hero portrait is stored in `assets/sharifah-portrait.png`.
